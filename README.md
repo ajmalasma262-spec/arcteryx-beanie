@@ -9,3 +9,5 @@ https://outfitly.com.au/williams-shoes/
 # social media account
 # blogger
 https://www.blogger.com/blog/post/edit/1940166307973822886/375817053948684731
+# new balance au
+https://outfitly.com.au/new-balance-shoes/
